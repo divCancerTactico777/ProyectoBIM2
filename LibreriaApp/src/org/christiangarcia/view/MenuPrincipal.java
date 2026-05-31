@@ -5,7 +5,7 @@
 package org.christiangarcia.view;
 import java.util.Scanner;
 import org.christiangarcia.controller.CategoriaController;
-
+import org.christiangarcia.model.conexion.Conexion;
 public class MenuPrincipal {
     
     //herramienta scanner
@@ -18,8 +18,8 @@ public class MenuPrincipal {
             System.out.println(" SISTEMA CENTRAL LIBRERIA");
             System.out.println("-------------------------");
             System.out.println("1. Entrar a CATEGORIAS");
-            System.out.println("2. Entrar a EDITORIALES");
-            System.out.println("3. Entrar a LIBROS");
+            System.out.println("2. Entrar a CURSOS");
+            System.out.println("3. Entrar a ESTUDIANTES");
             System.out.println("4. SALIR DEL SISTEMA ");
             System.out.println(" Seleccione una opcion: ");
             
@@ -34,11 +34,11 @@ public class MenuPrincipal {
                     break;
                 case 2:
                    //instanciar vista EDITORIALES
-                    System.out.println("EDITORIALES");
+                    System.out.println("CURSOS");
                     break;
                 case 3:
                     //instanciar vista LIBROS
-                    System.out.println("LIBROS");
+                    System.out.println("ESTUDIANTES");
                     break;
                 case 4:
                     System.out.println("\n HASTA LA PRÓXIMA");
