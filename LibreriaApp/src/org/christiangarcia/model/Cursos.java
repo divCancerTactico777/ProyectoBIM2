@@ -8,7 +8,7 @@ package org.christiangarcia.model;
  *
  * @author informatica
  */
-public class Editorial {
+public class Cursos {
     
     //nit, nombre, telefono, direccion
     private String nombreEditorial;
@@ -16,10 +16,10 @@ public class Editorial {
     private String telefonoEditorial;
     private String direccionEditorial;
 
-    public Editorial() {
+    public Cursos() {
     }
 
-    public Editorial(String nombreEditorial, String nit, String telefonoEditorial, String direccionEditorial) {
+    public Cursos(String nombreEditorial, String nit, String telefonoEditorial, String direccionEditorial) {
         this.nombreEditorial = nombreEditorial;
         this.nit = nit;
         this.telefonoEditorial = telefonoEditorial;
